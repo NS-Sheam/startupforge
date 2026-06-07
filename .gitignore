@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Next.js build outputs
+client/.next/
+client/out/
+
+# Vercel configuration
+.vercel/
+client/.vercel/
+server/.vercel/
+
+# Environment files and secrets
+.env
+.env.local
+.env.production
+.env.development
+client/.env*.local
+server/.env
+
+# OS files
+.DS_Store
